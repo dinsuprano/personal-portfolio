@@ -44,12 +44,12 @@ export default {
 			<p
 				class="font-general-medium mt-2 text-lg sm:text-xl  xl:text-2xl text-center sm:text-left leading-none text-gray-400"
 			>
-				Software Developer
+				Freelance Software Developer
 			</p>
 			<p
 				class="font-general-medium mt-2 text-base sm:text-lg xl:text-xl text-center sm:text-left leading-none text-gray-500"
 			>
-				Building efficient and scalable web applications.
+				Building efficient and scalable web applications with modern technologies like React, Vue, and Laravel.
 			</p>
 			<div class="flex justify-center sm:block">
 				<a

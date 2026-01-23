@@ -28,7 +28,7 @@
 
                 <div class="relative pl-8 space-y-8">
                     <!-- Vertical timeline line -->
-                    <div class="absolute left-0 top-2 bottom-2 w-0.5 bg-gray-300 dark:bg-gray-600"></div>
+                    <div class="absolute left-[5px] top-2 bottom-2 w-0.5 bg-gray-300 dark:bg-gray-600"></div>
 
                     <div
                         v-for="item in experience"
@@ -36,7 +36,7 @@
                         class="relative"
                     >
                         <!-- Timeline dot -->
-                        <div class="absolute -left-[33px] top-1.5 w-3 h-3 rounded-full bg-amber-500 ring-4 ring-white dark:ring-gray-900"></div>
+                        <div class="absolute -left-8 top-1.5 w-3 h-3 rounded-full bg-amber-500 ring-4 ring-white dark:ring-gray-900"></div>
 
                         <!-- Content card -->
                         <div class="bg-secondary-light dark:bg-ternary-dark rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow duration-300">
@@ -72,7 +72,7 @@
 
                 <div class="relative pl-8 space-y-8">
                     <!-- Vertical timeline line -->
-                    <div class="absolute left-0 top-2 bottom-2 w-0.5 bg-gray-300 dark:bg-gray-600"></div>
+                    <div class="absolute left-[5px] top-2 bottom-2 w-0.5 bg-gray-300 dark:bg-gray-600"></div>
 
                     <div
                         v-for="item in education"
@@ -80,7 +80,7 @@
                         class="relative"
                     >
                         <!-- Timeline dot -->
-                        <div class="absolute -left-[33px] top-1.5 w-3 h-3 rounded-full bg-blue-500 ring-4 ring-white dark:ring-gray-900"></div>
+                        <div class="absolute -left-8 top-1.5 w-3 h-3 rounded-full bg-blue-500 ring-4 ring-white dark:ring-gray-900"></div>
 
                         <!-- Content card -->
                         <div class="bg-secondary-light dark:bg-ternary-dark rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow duration-300">
@@ -113,16 +113,16 @@ export default {
                 {
                     id: 1,
                     period: '2025 - Present',
-                    role: 'Software Developer (Contract)',
+                    role: 'Freelance Software Developer (Contract for Service)',
                     company: 'TNB Labs Sdn Bhd',
-                    description: 'Develop a web application using React and Laravel for internal company use.',
+                    description: 'Developed an SGP documentation management system for TNB Labs, implementing a modernized CRUD workflow using React, Laravel (Inertia.js), and MySQL',
                 },
                 {
                     id: 2,
                     period: '2023 - 2024',
                     role: 'Web Developer Intern',
                     company: 'Rania Resources Sdn Bhd',
-                    description: 'Developed and maintained client projects with Livewire and Laravel.',
+                    description: 'Developed a new submodule for the system, utilizing Livewire and Laravel for both frontend and backend development',
                 },
                 // {
                 //     id: 3,
@@ -138,7 +138,7 @@ export default {
                     period: '2021 - 2024',
                     degree: 'Bachelor of Computer Science (Software Technology)',
                     institution: 'Universiti Kebangsaan Malaysia',
-                    description: 'Specialized in Software Engineering and Web Technologies.',
+                    description: 'Focused on software engineering principles, web development, and database systems. Completed coursework in algorithms, data structures, object-oriented programming, and agile methodologies. Gained hands-on experience through team-based projects and practical assignments.',
                 },
                 {
                     id: 2,
