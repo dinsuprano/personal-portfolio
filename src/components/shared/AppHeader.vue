@@ -91,7 +91,7 @@ export default {
 					<router-link to="/">
 						<!-- Single SVG that adapts to theme via Tailwind dark: -->
 						<NLogo
-							class="w-24 h-auto text-secondary-dark dark:text-ternary-light"
+							class="w-10 sm:w-12 h-auto text-black dark:text-white"
 						/>
 					</router-link>
 				</div>

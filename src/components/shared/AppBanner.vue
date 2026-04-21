@@ -33,9 +33,9 @@ export default {
 				> whoami
 			</p>
 			<h1
-				class="font-sans font-extrabold tracking-tight text-5xl md:text-6xl xl:text-7xl text-primary-dark dark:text-primary-light mb-4"
+				class="font-sans font-extrabold tracking-tight text-4xl md:text-5xl xl:text-6xl text-primary-dark dark:text-primary-light mb-4"
 			>
-				Nuruddin Naim.
+				Nuruddin Naim
 			</h1>
 			<p
 				class="font-sans font-medium text-xl sm:text-2xl text-gray-600 dark:text-gray-300 max-w-2xl mb-4"
