@@ -24,65 +24,44 @@ export default {
 
 <template>
 	<section
-		class="flex flex-col sm:justify-between items-center sm:flex-row mt-12 sm:mt-10 h-96"
+		class="flex flex-col sm:justify-between items-start sm:flex-row mt-12 sm:mt-24 mb-20"
 	>
-		<!-- Banner left contents -->
 		<div class="w-full text-left">
-			<!-- Image above the name -->
-			<!-- <div class="flex justify-center sm:justify-start mb-4">
-				<img
-					src="@/assets/images/gemini.png"
-					alt="Your Image"
-					class="w-20 h-20 rounded-full"
-				/>
-			</div> -->
-			<h1
-				class="font-general-semibold text-3xl md:text-3xl xl:text-4xl text-center sm:text-left text-ternary-dark dark:text-primary-light uppercase"
+			<p
+				class="font-mono text-gray-500 dark:text-gray-400 mb-2 text-sm sm:text-base"
 			>
-				Nuruddin Naim
+				> whoami
+			</p>
+			<h1
+				class="font-sans font-extrabold tracking-tight text-5xl md:text-6xl xl:text-7xl text-primary-dark dark:text-primary-light mb-4"
+			>
+				Nuruddin Naim.
 			</h1>
 			<p
-				class="font-general-medium mt-2 text-lg sm:text-xl  xl:text-2xl text-center sm:text-left leading-none text-gray-400"
+				class="font-sans font-medium text-xl sm:text-2xl text-gray-600 dark:text-gray-300 max-w-2xl mb-4"
 			>
 				Freelance Software Developer
 			</p>
 			<p
-				class="font-general-medium mt-2 text-base sm:text-lg xl:text-xl text-center sm:text-left leading-none text-gray-500"
+				class="font-sans text-lg sm:text-xl text-gray-500 dark:text-gray-400 max-w-2xl leading-relaxed mb-8"
 			>
 				Building efficient and scalable web applications with modern technologies like React, Vue, and Laravel.
 			</p>
-			<div class="flex justify-center sm:block">
+			<div class="flex sm:block">
 				<a
 					download="CV_Nuruddin.pdf"
 					href="/files/CV_Nuruddin.pdf"
-					class="flex justify-center items-center w-36 sm:w-48 mt-12 mb-6 sm:mb-0 text-lg border border-amber-200 dark:border-ternary-dark py-2.5 sm:py-3 shadow-lg rounded-lg bg-amber-50 focus:ring-1 focus:ring-amber-900 hover:bg-amber-500 text-gray-500 hover:text-white duration-500"
+					class="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-md text-white bg-black hover:bg-gray-800 dark:text-black dark:bg-white dark:hover:bg-gray-200 transition-colors duration-300"
 					aria-label="Download Resume"
 				>
 					<i
 						data-feather="arrow-down-circle"
-						class="ml-0 sm:ml-1 mr-2 sm:mr-3 w-5 sm:w-6 duration-100"
+						class="mr-2 w-5 h-5"
 					></i>
-					<span
-						class="text-sm sm:text-lg font-general-medium duration-100"
-						>Download CV</span
-					></a
-				>
+					<span>Download CV</span>
+				</a>
 			</div>
 		</div>
-
-		<!-- Banner right illustration
-		<div class="w-full md:w-2/3 text-right float-right">
-			<img
-				v-if="theme === 'light'"
-				src="@/assets/images/developer.svg"
-				alt="Developer"
-			/>
-			<img
-				v-else
-				src="@/assets/images/developer-dark.svg"
-				alt="Developer"
-			/>
-		</div> -->
 	</section>
 </template>
 

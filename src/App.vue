@@ -56,12 +56,12 @@ export default {
 }
 
 .vue-back-to-top {
-	@apply p-2 bg-amber-500 hover:bg-amber-600 text-white transition
-        duration-500
+	@apply p-2 bg-gray-900 hover:bg-gray-800 dark:bg-gray-100 dark:hover:bg-white text-white dark:text-gray-900 transition
+        duration-300
         ease-in-out
         transform
-        hover:-translate-y-1 hover:scale-110;
-	border-radius: 50%;
+        hover:-translate-y-1 shadow-md;
+	border-radius: 8px;
 	font-size: 22px;
 	line-height: 22px;
 }

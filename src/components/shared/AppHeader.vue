@@ -81,11 +81,9 @@ export default {
 </script>
 
 <template>
-	<nav id="nav" class="sm:container sm:mx-auto">
+	<nav id="nav" class="w-full border-b border-gray-200 dark:border-gray-800 bg-secondary-light dark:bg-primary-dark sticky top-0 z-50 transition-colors duration-300">
 		<!-- Header start -->
-		<div
-			class="z-10 max-w-screen-lg xl:max-w-screen-xl block sm:flex sm:justify-between sm:items-center my-6"
-		>
+		<div class="sm:container sm:mx-auto max-w-screen-lg xl:max-w-screen-xl block sm:flex sm:justify-between sm:items-center py-4">
 			<!-- Header menu links and small screen hamburger menu -->
 			<div class="flex justify-between items-center px-4 sm:px-0">
 				<!-- Header logos -->
@@ -172,8 +170,8 @@ export default {
 
 <style scoped>
 #nav a.router-link-exact-active {
-	@apply text-amber-700;
-	@apply dark:text-amber-400;
-	@apply font-medium;
+	@apply text-black;
+	@apply dark:text-white;
+	@apply font-bold;
 }
 </style>

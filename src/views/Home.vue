@@ -27,19 +27,19 @@ export default {
 		<div class="mt-10 sm:mt-20 flex justify-center">
 			<router-link
 				to="/projects"
-				class="font-general-medium flex items-center px-6 py-3 rounded-lg shadow-lg hover:shadow-xl bg-amber-500 hover:bg-amber-600 focus:ring-1 focus:ring-amber-900 text-white text-lg sm:text-xl duration-300"
+				class="font-sans font-medium flex items-center px-6 py-3 rounded-md border border-gray-300 dark:border-gray-700 hover:bg-gray-100 dark:hover:bg-gray-800 text-black dark:text-white text-lg transition-colors duration-300"
 				aria-label="More Projects"
 			>
 				<Button title="More Projects" />
 			</router-link>
 		</div>
 
-		<!-- Tech Carousel -->
-		<div class="mt-20">
-			<h1 class="font-general-semibold text-2xl sm:text-5xl font-semibold mb-2 text-ternary-dark dark:text-ternary-light">
-                Skills
-            </h1>
-			<TechCarousel :duration="40" />
+		<!-- Skills -->
+		<div class="mt-20 sm:mt-32">
+			<h2 class="font-mono text-2xl font-bold mb-8 text-primary-dark dark:text-primary-light">
+                > current_stack
+            </h2>
+			<TechCarousel />
 		</div>
 	</div>
 </template>

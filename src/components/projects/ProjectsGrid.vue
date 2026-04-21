@@ -47,44 +47,37 @@ export default {
 </script>
 
 <template>
-    <!-- Projects grid -->
-    <section class="pt-10 sm:pt-14">
+    <section class="pt-10 sm:pt-14 pb-20">
         <!-- Projects grid title -->
-        <div class="text-center">
-            <p
-                class="font-general-semibold text-2xl sm:text-5xl font-semibold mb-2 text-ternary-dark dark:text-ternary-light"
+        <div class="mb-8 border-b border-gray-200 dark:border-gray-800 pb-4">
+            <h2
+                class="font-mono text-2xl font-bold text-primary-dark dark:text-primary-light"
             >
-                {{ projectsHeading }}
-            </p>
+                > {{ projectsHeading.toLowerCase() }}
+            </h2>
         </div>
 
         <!-- Filter and search projects -->
-        <div class="mt-10 sm:mt-10">
-            <h3 class="text-center text-secondary-dark dark:text-ternary-light text-md sm:text-xl font-normal mb-4">
-                Search projects by title or filter by category
-            </h3>
-            <div class="flex justify-between border-b border-primary-light dark:border-secondary-dark pb-3 gap-2">
-                <div class="flex justify-between gap-2">
-                    <span class="hidden sm:block bg-primary-light dark:bg-ternary-dark p-2.5 shadow-sm rounded-xl cursor-pointer">
-                        <i data-feather="search" class="text-ternary-dark dark:text-ternary-light"></i>
-                    </span>
-                    <input
-                        v-model="searchProject"
-                        class="font-general-medium pl-3 pr-1 sm:px-4 py-2 border-1 border-gray-200 dark:border-secondary-dark rounded-lg text-sm sm:text-md bg-secondary-light dark:bg-ternary-dark text-primary-dark dark:text-ternary-light"
-                        type="search"
-                        placeholder="Search Projects"
-                    />
-                </div>
+        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-4 mb-8">
+            <div class="relative flex-1 max-w-md w-full">
+                <span class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+                    <i data-feather="search" class="w-4 h-4 text-gray-400"></i>
+                </span>
+                <input
+                    v-model="searchProject"
+                    class="w-full pl-10 pr-4 py-2 border border-gray-300 dark:border-gray-700 rounded-md text-sm bg-white dark:bg-black text-gray-900 dark:text-gray-100 focus:ring-1 focus:ring-gray-500 focus:border-gray-500 transition-colors"
+                    type="search"
+                    placeholder="Find a repository..."
+                />
+            </div>
+            <div class="w-full sm:w-auto">
                 <ProjectsFilter @filter="selectedCategory = $event" />
             </div>
         </div>
 
         <!-- Projects list -->
-        <div class="container mx-auto px-4 py-10">
-            <!-- 2 Column Grid Layout -->
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <ProjectSingle v-for="project in filteredProjects" :key="project.id" :project="project" />
-            </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <ProjectSingle v-for="project in filteredProjects" :key="project.id" :project="project" />
         </div>
     </section>
 </template>

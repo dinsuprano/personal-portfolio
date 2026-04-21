@@ -44,25 +44,25 @@ export default {
 	</div> -->
 	
 
-	<div className="divide-y divide-gray-200 dark:divide-gray-700">
-        <div className="space-y-2 pt-6 pb-8 md:space-y-5">
-          <h1 className="font-general-semibold text-2xl sm:text-5xl font-semibold mb-2 text-ternary-dark dark:text-ternary-light">
-            About Me
+	<div class="divide-y divide-gray-200 dark:divide-gray-800">
+        <div class="space-y-2 pt-6 pb-4 md:space-y-5">
+          <h1 class="font-mono text-2xl font-bold mb-2 text-primary-dark dark:text-primary-light">
+            > about_me
           </h1>
         </div>
-        <div className="items-start space-y-2 xl:grid xl:grid-cols-3 xl:gap-x-8 xl:space-y-0">
-          <div className="flex flex-col items-center space-x-2 pt-8">
+        <div class="items-start space-y-2 xl:grid xl:grid-cols-3 xl:gap-x-8 xl:space-y-0">
+          <div class="flex flex-col items-center space-x-2 pt-8">
 			<img
 				src="@/assets/images/profile.png"
-				class="h-48 w-48 rounded-full"
+				class="h-48 w-48 rounded-full grayscale hover:grayscale-0 transition-all duration-500 shadow-md"
 				alt=""
 			/>
           </div>
-          <div className="prose dark:prose-invert max-w-none pt-8 pb-8 xl:col-span-2">
+          <div class="prose dark:prose-invert max-w-none pt-8 pb-8 xl:col-span-2">
             <p
 				v-for="bio in bios"
 				:key="bio.id"
-				class="font-general-regular mb-4 text-ternary-dark dark:text-ternary-light text-lg text-justify"
+				class="font-sans mb-4 text-gray-700 dark:text-gray-300 text-lg leading-relaxed text-justify"
 			>
 				{{ bio.bio }}
 			</p>

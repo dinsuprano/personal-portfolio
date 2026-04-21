@@ -1,36 +1,29 @@
 <template>
   <svg
-    viewBox="0 0 256 256"
+    viewBox="0 0 240 240"
     role="img"
     aria-label="N logo"
     xmlns="http://www.w3.org/2000/svg"
   >
     <defs>
       <mask id="n-cut" maskUnits="userSpaceOnUse">
-        <rect width="256" height="256" fill="black" />
-        <!-- Circular badge kept -->
-        <circle cx="128" cy="128" r="112" fill="white" />
-        <!-- Cut out the N -->
-        <g fill="black">
-          <!-- Left vertical -->
-          <rect x="72" y="36" width="28" height="184" rx="14" />
-          <!-- Right vertical -->
-          <rect x="156" y="36" width="28" height="184" rx="14" />
-          <!-- Diagonal connector -->
-          <rect
-            x="114"
-            y="8"
-            width="28"
-            height="240"
-            rx="14"
-            transform="rotate(27 128 128)"
-          />
-        </g>
+        <rect width="240" height="240" fill="white" />
+        <!-- Cutout gap for the diagonals to create the stencil effect -->
+        <polygon points="55,20 135,20 185,220 105,220" fill="black" />
       </mask>
     </defs>
 
-    <!-- Use currentColor so Tailwind text-* controls the logo color -->
-    <rect width="256" height="256" fill="currentColor" mask="url(#n-cut)" />
+    <!-- Vertical pillars with the gap masked out -->
+    <g mask="url(#n-cut)" fill="currentColor">
+      <rect x="20" y="20" width="50" height="200" />
+      <rect x="170" y="20" width="50" height="200" />
+    </g>
+
+    <!-- Double hollow diagonal lines in the style of X -->
+    <g fill="currentColor">
+      <polygon points="70,20 85,20 135,220 120,220" />
+      <polygon points="105,20 120,20 170,220 155,220" />
+    </g>
   </svg>
 </template>
 

@@ -57,29 +57,16 @@ export default {
 
 <style scoped>
 .social-icon-container {
-	@apply relative flex items-center justify-center w-14 h-14 sm:w-16 sm:h-16 rounded-2xl;
-	@apply bg-gradient-to-br from-gray-50 to-gray-100 dark:from-gray-800 dark:to-gray-900;
+	@apply relative flex items-center justify-center w-12 h-12 sm:w-14 sm:h-14 rounded-lg;
+	@apply bg-gray-50 dark:bg-gray-800;
 	@apply border border-gray-200 dark:border-gray-700;
-	@apply shadow-lg hover:shadow-2xl;
-	@apply text-gray-600 dark:text-gray-400;
-	@apply transition-all duration-300 ease-out;
-	backdrop-filter: blur(10px);
+	@apply text-gray-500 dark:text-gray-400;
+	@apply transition-colors duration-300;
 }
 
 .social-icon-container:hover {
-	@apply border-amber-400 dark:border-amber-500;
-	@apply text-amber-600 dark:text-amber-400;
-	@apply bg-gradient-to-br from-amber-50 to-orange-50 dark:from-amber-900 dark:to-orange-900;
-	transform: translateY(-4px);
-}
-
-.social-icon-container::before {
-	content: '';
-	@apply absolute inset-0 rounded-2xl opacity-0 transition-opacity duration-300;
-	background: linear-gradient(135deg, rgba(251, 191, 36, 0.1), rgba(249, 115, 22, 0.1));
-}
-
-.social-icon-container:hover::before {
-	@apply opacity-100;
+	@apply border-gray-400 dark:border-gray-500;
+	@apply text-black dark:text-white;
+	@apply bg-gray-100 dark:bg-gray-700;
 }
 </style>

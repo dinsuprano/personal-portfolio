@@ -8,55 +8,39 @@ export default {
 	<a
 		:href="project.link"
 		target="_blank"
-		class="group block relative overflow-hidden bg-secondary-light dark:bg-ternary-dark rounded-xl shadow-sm hover:shadow-2xl transition-all duration-300 border border-gray-200 dark:border-gray-700"
+		class="group block relative bg-white dark:bg-black rounded-md transition-colors duration-300 border border-gray-200 dark:border-gray-800 hover:border-gray-400 dark:hover:border-gray-500 p-5 sm:p-6"
 	>
-		<!-- Gradient overlay on hover -->
-		<div class="absolute inset-0 bg-gradient-to-br from-amber-500/0 to-blue-500/0 group-hover:from-amber-500/5 group-hover:to-blue-500/5 transition-all duration-300 pointer-events-none"></div>
-
-		<!-- Card content -->
-		<div class="relative p-6 sm:p-8">
+	<!-- Card content -->
+		<div class="relative h-full flex flex-col">
 			<!-- Header with icon -->
-			<div class="flex items-start justify-between mb-4">
-				<div class="flex-1">
-					<!-- Project icon/badge -->
-					<div class="w-12 h-12 rounded-lg bg-gradient-to-br from-amber-400 to-amber-600 dark:from-amber-500 dark:to-amber-700 flex items-center justify-center mb-4 shadow-lg group-hover:scale-110 transition-transform duration-300">
-						<svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-							<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
-						</svg>
-					</div>
-
+			<div class="flex items-start justify-between mb-2">
+				<div class="flex items-center space-x-2">
+					<svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-gray-500 dark:text-gray-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+						<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-6l-2-2H5a2 2 0 00-2 2z" />
+					</svg>
 					<!-- Title -->
-					<h3 class="font-general-semibold text-2xl text-primary-dark dark:text-primary-light font-bold mb-3 group-hover:text-amber-600 dark:group-hover:text-amber-400 transition-colors duration-300">
+					<h3 class="font-sans font-semibold text-xl text-blue-600 dark:text-blue-400 hover:underline">
 						{{ project.title }}
 					</h3>
-				</div>
-
-				<!-- External link icon -->
-				<div class="ml-4 w-8 h-8 rounded-full bg-gray-100 dark:bg-gray-800 flex items-center justify-center opacity-0 group-hover:opacity-100 transform translate-x-2 group-hover:translate-x-0 transition-all duration-300">
-					<svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-gray-600 dark:text-gray-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-						<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-					</svg>
 				</div>
 			</div>
 
 			<!-- Description -->
-			<p class="font-general-regular text-base text-gray-600 dark:text-gray-400 leading-relaxed mb-6 line-clamp-3">
-				{{ project.description }}
+			<p class="font-sans text-sm text-gray-600 dark:text-gray-400 leading-relaxed mb-4 flex-grow line-clamp-3 text-justify ml-7">
+				{{ project.description || 'No description provided.' }}
 			</p>
 
-			<!-- Tags -->
-			<div class="flex flex-wrap gap-2">
+			<!-- Tags (Languages) -->
+			<div class="flex flex-wrap items-center gap-3 mt-auto ml-7">
 				<span
 					v-for="tag in project.tags"
 					:key="tag"
-					class="px-3 py-1.5 text-xs font-medium bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 rounded-full hover:bg-amber-100 dark:hover:bg-amber-900/20 hover:text-amber-700 dark:hover:text-amber-400 transition-colors duration-200"
+					class="flex items-center text-xs font-mono text-gray-600 dark:text-gray-400"
 				>
+					<span class="w-2.5 h-2.5 rounded-full bg-gray-400 dark:bg-gray-600 mr-1.5"></span>
 					{{ tag }}
 				</span>
 			</div>
-
-			<!-- Bottom border accent -->
-			<div class="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-amber-500 to-blue-500 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></div>
 		</div>
 	</a>
 </template>

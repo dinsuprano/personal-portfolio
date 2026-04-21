@@ -8,14 +8,14 @@ export default { components: { Button, FormInput, FormTextarea } };
 <template>
 	<div class="w-full md:w-1/2">
 		<div
-			class="leading-loose max-w-xl m-4 p-7 bg-secondary-light dark:bg-secondary-dark rounded-xl shadow-xl text-left"
+			class="leading-loose max-w-xl m-4 p-7 bg-white dark:bg-black rounded-md border border-gray-200 dark:border-gray-800 text-left"
 		>
-			<p
-				class="font-general-medium text-primary-dark dark:text-primary-light text-2xl mb-8"
+			<h2
+				class="font-mono text-primary-dark dark:text-primary-light text-2xl font-bold mb-8"
 			>
-				Contact Form
-			</p>
-			<form action="#" class="font-general-regular space-y-7">
+				> get_in_touch
+			</h2>
+			<form action="#" class="font-sans space-y-7">
 				<FormInput label="Full Name" inputIdentifier="name" />
 				<FormInput
 					label="Email"
@@ -28,7 +28,7 @@ export default { components: { Button, FormInput, FormTextarea } };
 				<div>
 					<Button
 						title="Send Message"
-						class="px-4 py-2.5 text-white tracking-wider bg-amber-500 hover:bg-amber-600 focus:ring-1 focus:ring-amber-900 rounded-lg duration-500"
+						class="px-6 py-3 text-white tracking-wider bg-black hover:bg-gray-800 dark:text-black dark:bg-white dark:hover:bg-gray-200 focus:ring-1 focus:ring-gray-500 rounded-md transition-colors duration-300"
 						type="submit"
 						aria-label="Send Message"
 					/>

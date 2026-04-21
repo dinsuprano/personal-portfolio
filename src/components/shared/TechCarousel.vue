@@ -1,25 +1,15 @@
 <template>
-  <div class="overflow-hidden w-full py-8 mt-10">
-    <div
-      class="flex items-center animate-scroll whitespace-nowrap"
-      :style="{ animationDuration: duration + 's' }"
-    >
+  <div class="w-full">
+    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
       <div
-        v-for="(logo, idx) in logos"
+        v-for="(tech, idx) in technologies"
         :key="idx"
-        class="mx-8 flex-shrink-0"
-        style="width: 80px; height: 80px;"
+        class="flex items-center space-x-3 p-4 border border-gray-200 dark:border-gray-800 rounded-md bg-white dark:bg-black hover:border-gray-400 dark:hover:border-gray-500 transition-colors duration-300"
       >
-        <img :src="logo.src" :alt="logo.alt" class="w-full h-full object-contain" />
-      </div>
-      <!-- Duplicate for seamless loop -->
-      <div
-        v-for="(logo, idx) in logos"
-        :key="'dup-' + idx"
-        class="mx-8 flex-shrink-0"
-        style="width: 80px; height: 80px;"
-      >
-        <img :src="logo.src" :alt="logo.alt" class="w-full h-full object-contain" />
+        <div class="w-8 h-8 flex-shrink-0 flex items-center justify-center">
+          <img :src="tech.src" :alt="tech.name" class="max-w-full max-h-full object-contain filter grayscale hover:grayscale-0 transition-all duration-300" />
+        </div>
+        <span class="font-sans font-medium text-sm text-gray-700 dark:text-gray-300">{{ tech.name }}</span>
       </div>
     </div>
   </div>
@@ -28,25 +18,19 @@
 <script>
 export default {
   name: "TechCarousel",
-  props: {
-    duration: {
-      type: Number,
-      default: 30, // seconds for one full scroll
-    },
-  },
   data() {
     return {
-      logos: [
-        { src: require('@/assets/logos/python.png'), alt: 'Python' },
-        { src: require('@/assets/logos/react.png'), alt: 'React' },
-        { src: require('@/assets/logos/C.png'), alt: 'C' },
-        { src: require('@/assets/logos/laravel.png'), alt: 'Laravel' },
-        { src: require('@/assets/logos/php.png'), alt: 'PHP' },
-        { src: require('@/assets/logos/postgress.png'), alt: 'Postgresql' },
-        { src: require('@/assets/logos/mysql.png'), alt: 'MySQL' },
-        { src: require('@/assets/logos/js1.png'), alt: 'JavaScript' },
-        { src: require('@/assets/logos/java.png'), alt: 'Java' },
-        { src: require('@/assets/logos/vue.png'), alt: 'Vue' },
+      technologies: [
+        { name: 'JavaScript', src: require('@/assets/logos/js1.png') },
+        { name: 'Vue.js', src: require('@/assets/logos/vue.png') },
+        { name: 'React', src: require('@/assets/logos/react.png') },
+        { name: 'PHP', src: require('@/assets/logos/php.png') },
+        { name: 'Laravel', src: require('@/assets/logos/laravel.png') },
+        { name: 'Python', src: require('@/assets/logos/python.png') },
+        { name: 'Java', src: require('@/assets/logos/java.png') },
+        { name: 'C', src: require('@/assets/logos/C.png') },
+        { name: 'PostgreSQL', src: require('@/assets/logos/postgress.png') },
+        { name: 'MySQL', src: require('@/assets/logos/mysql.png') },
       ],
     };
   },
@@ -54,17 +38,5 @@ export default {
 </script>
 
 <style scoped>
-@keyframes scroll {
-  0% {
-    transform: translateX(0%);
-  }
-  100% {
-    transform: translateX(-50%);
-  }
-}
-.animate-scroll {
-  animation-name: scroll;
-  animation-timing-function: linear;
-  animation-iteration-count: infinite;
-}
+/* Removed animation styles for a clean, static grid */
 </style>

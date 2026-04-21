@@ -1,5 +1,3 @@
-const colors = require('tailwindcss/colors');
-
 module.exports = {
 	content: [
 		'./src/**/*.vue',
@@ -13,13 +11,17 @@ module.exports = {
 	theme: {
 		extend: {
 			colors: {
-				'primary-light': '#F7F8FC',
-				'secondary-light': '#FFFFFF',
-				'ternary-light': '#f6f7f8',
+				'primary-light': '#FFFFFF',
+				'secondary-light': '#FAFAFA',
+				'ternary-light': '#EAEAEA',
 
-				'primary-dark': '#0D2438',
-				'secondary-dark': '#102D44',
-				'ternary-dark': '#1E3851',
+				'primary-dark': '#000000',
+				'secondary-dark': '#111111',
+				'ternary-dark': '#333333',
+			},
+			fontFamily: {
+				sans: ['Inter', 'ui-sans-serif', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'Helvetica Neue', 'Arial', 'sans-serif'],
+				mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'Liberation Mono', 'Courier New', 'monospace'],
 			},
 			container: {
 				padding: {

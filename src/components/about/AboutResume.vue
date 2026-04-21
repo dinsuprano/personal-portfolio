@@ -1,34 +1,31 @@
 <template>
     <div class="py-12 sm:py-16">
         <!-- Section title -->
-        <div class="text-center mb-12">
-            <h2 class="text-3xl sm:text-4xl font-bold text-primary-dark dark:text-primary-light mb-2">
-                Resume
+        <div class="mb-12 border-b border-gray-200 dark:border-gray-800 pb-4">
+            <h2 class="font-mono text-2xl font-bold text-primary-dark dark:text-primary-light mb-2">
+                > experience_and_education
             </h2>
-            <p class="text-lg text-gray-600 dark:text-gray-400">
+            <p class="font-sans text-sm text-gray-600 dark:text-gray-400">
                 My professional journey and educational background
             </p>
         </div>
 
         <!-- Timeline grid -->
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
             <!-- Experience Column -->
             <div class="space-y-8">
-                <div class="flex items-center gap-3 mb-8">
-                    <div class="w-10 h-10 rounded-full bg-amber-500 flex items-center justify-center">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-white" viewBox="0 0 20 20" fill="currentColor">
-                            <path fill-rule="evenodd" d="M6 6V5a3 3 0 013-3h2a3 3 0 013 3v1h2a2 2 0 012 2v3.57A22.952 22.952 0 0110 13a22.95 22.95 0 01-8-1.43V8a2 2 0 012-2h2zm2-1a1 1 0 011-1h2a1 1 0 011 1v1H8V5zm1 5a1 1 0 011-1h.01a1 1 0 110 2H10a1 1 0 01-1-1z" clip-rule="evenodd" />
-                            <path d="M2 13.692V16a2 2 0 002 2h12a2 2 0 002-2v-2.308A24.974 24.974 0 0110 15c-2.796 0-5.487-.46-8-1.308z" />
-                        </svg>
-                    </div>
-                    <h3 class="text-2xl font-semibold text-primary-dark dark:text-primary-light">
+                <div class="flex items-center gap-3 mb-6">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-gray-500 dark:text-gray-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                    </svg>
+                    <h3 class="font-sans text-xl font-bold text-primary-dark dark:text-primary-light">
                         Experience
                     </h3>
                 </div>
 
                 <div class="relative pl-8 space-y-8">
                     <!-- Vertical timeline line -->
-                    <div class="absolute left-[5px] top-2 bottom-2 w-0.5 bg-gray-300 dark:bg-gray-600"></div>
+                    <div class="absolute left-[5px] top-2 bottom-2 w-px bg-gray-200 dark:bg-gray-800"></div>
 
                     <div
                         v-for="item in experience"
@@ -36,20 +33,22 @@
                         class="relative"
                     >
                         <!-- Timeline dot -->
-                        <div class="absolute -left-8 top-1.5 w-3 h-3 rounded-full bg-amber-500 ring-4 ring-white dark:ring-gray-900"></div>
+                        <div class="absolute -left-8 top-2 w-3 h-3 rounded-full bg-gray-400 dark:bg-gray-600 ring-4 ring-white dark:ring-black border border-gray-200 dark:border-gray-800"></div>
 
                         <!-- Content card -->
-                        <div class="bg-secondary-light dark:bg-ternary-dark rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow duration-300">
-                            <span class="inline-block px-3 py-1 text-xs font-medium bg-amber-100 dark:bg-amber-900/30 text-amber-700 dark:text-amber-400 rounded-full mb-3">
-                                {{ item.period }}
-                            </span>
-                            <h4 class="text-xl font-semibold text-primary-dark dark:text-primary-light mb-1">
+                        <div class="group block relative bg-white dark:bg-black rounded-md transition-colors duration-300 border border-gray-200 dark:border-gray-800 hover:border-gray-400 dark:hover:border-gray-500 p-5 sm:p-6">
+                            <div class="mb-3">
+                                <span class="inline-block px-3 py-1 text-xs font-mono bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 rounded-full">
+                                    {{ item.period }}
+                                </span>
+                            </div>
+                            <h4 class="font-sans text-lg font-semibold text-blue-600 dark:text-blue-400 mb-1">
                                 {{ item.role }}
                             </h4>
-                            <p class="text-amber-600 dark:text-amber-400 font-medium mb-3">
+                            <p class="font-sans text-sm font-medium text-gray-900 dark:text-gray-100 mb-3">
                                 {{ item.company }}
                             </p>
-                            <p class="text-gray-600 dark:text-gray-400 leading-relaxed">
+                            <p class="font-sans text-sm text-gray-600 dark:text-gray-400 leading-relaxed text-justify">
                                 {{ item.description }}
                             </p>
                         </div>
@@ -59,20 +58,20 @@
 
             <!-- Education Column -->
             <div class="space-y-8">
-                <div class="flex items-center gap-3 mb-8">
-                    <div class="w-10 h-10 rounded-full bg-blue-500 flex items-center justify-center">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-white" viewBox="0 0 20 20" fill="currentColor">
-                            <path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 9.397L5 10.12v4.102a8.969 8.969 0 00-1.05-.174 1 1 0 01-.89-.89 11.115 11.115 0 01.25-3.762zM9.3 16.573A9.026 9.026 0 007 14.935v-3.957l1.818.78a3 3 0 002.364 0l5.508-2.361a11.026 11.026 0 01.25 3.762 1 1 0 01-.89.89 8.968 8.968 0 00-5.35 2.524 1 1 0 01-1.4 0zM6 18a1 1 0 001-1v-2.065a8.935 8.935 0 00-2-.712V17a1 1 0 001 1z" />
-                        </svg>
-                    </div>
-                    <h3 class="text-2xl font-semibold text-primary-dark dark:text-primary-light">
+                <div class="flex items-center gap-3 mb-6">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-gray-500 dark:text-gray-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path d="M12 14l9-5-9-5-9 5 9 5z" />
+                        <path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14zm-4 6v-7.5l4-2.222" />
+                    </svg>
+                    <h3 class="font-sans text-xl font-bold text-primary-dark dark:text-primary-light">
                         Education
                     </h3>
                 </div>
 
                 <div class="relative pl-8 space-y-8">
                     <!-- Vertical timeline line -->
-                    <div class="absolute left-[5px] top-2 bottom-2 w-0.5 bg-gray-300 dark:bg-gray-600"></div>
+                    <div class="absolute left-[5px] top-2 bottom-2 w-px bg-gray-200 dark:bg-gray-800"></div>
 
                     <div
                         v-for="item in education"
@@ -80,20 +79,22 @@
                         class="relative"
                     >
                         <!-- Timeline dot -->
-                        <div class="absolute -left-8 top-1.5 w-3 h-3 rounded-full bg-blue-500 ring-4 ring-white dark:ring-gray-900"></div>
+                        <div class="absolute -left-8 top-2 w-3 h-3 rounded-full bg-gray-400 dark:bg-gray-600 ring-4 ring-white dark:ring-black border border-gray-200 dark:border-gray-800"></div>
 
                         <!-- Content card -->
-                        <div class="bg-secondary-light dark:bg-ternary-dark rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow duration-300">
-                            <span class="inline-block px-3 py-1 text-xs font-medium bg-blue-100 dark:bg-blue-900/30 text-blue-700 dark:text-blue-400 rounded-full mb-3">
-                                {{ item.period }}
-                            </span>
-                            <h4 class="text-xl font-semibold text-primary-dark dark:text-primary-light mb-1">
+                        <div class="group block relative bg-white dark:bg-black rounded-md transition-colors duration-300 border border-gray-200 dark:border-gray-800 hover:border-gray-400 dark:hover:border-gray-500 p-5 sm:p-6">
+                            <div class="mb-3">
+                                <span class="inline-block px-3 py-1 text-xs font-mono bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 rounded-full">
+                                    {{ item.period }}
+                                </span>
+                            </div>
+                            <h4 class="font-sans text-lg font-semibold text-blue-600 dark:text-blue-400 mb-1">
                                 {{ item.degree }}
                             </h4>
-                            <p class="text-blue-600 dark:text-blue-400 font-medium mb-3">
+                            <p class="font-sans text-sm font-medium text-gray-900 dark:text-gray-100 mb-3">
                                 {{ item.institution }}
                             </p>
-                            <p class="text-gray-600 dark:text-gray-400 leading-relaxed">
+                            <p class="font-sans text-sm text-gray-600 dark:text-gray-400 leading-relaxed text-justify">
                                 {{ item.description }}
                             </p>
                         </div>
