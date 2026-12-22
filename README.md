@@ -1,39 +1,32 @@
-# Vuejs & TailwindCSS Portfolio - With Dark Mode
+# Personal Portfolio (Next.js + Tailwind CSS)
 
-A simple portfolio starter theme built with Vue.js v3 and Tailwind CSS v3.
+A personal portfolio website built with Next.js (App Router), TypeScript, and Tailwind CSS with dark mode support.
 
-## Url
+## URL
 
 [https://nuruddinnaim.com](https://nuruddinnaim.com)
 
 ## Setup
 
-1. Make sure you have Node JS installed. If you don't have it:
+1. Install dependencies:
 
--   [Download it from nodejs.org](https://nodejs.org)
--   [Install it using NVM ](https://github.com/nvm-sh/nvm)
--   If you're on Mac, Homebrew is a good option too:
-
-
-2. Install packages and dependencies:
-
-```
+```bash
 npm install
 ```
 
-3. Build the package:
+2. Start the local development server at `http://localhost:3000`:
 
+```bash
+npm run dev
 ```
+
+3. Build for production:
+
+```bash
 npm run build
+npm run start
 ```
 
-4. Start a local dev server at `http://localhost:8080`:
+## Deployment
 
-```
-npm run serve
-```
-
-## Notes
-
-- I used this template to help me understand how Vue works. After learning the basics, I customized it to fit my needs. This hands-on method was how I learned.
-- Learning is always free — but it takes passion and persistence. Never give up.
+Ready to deploy on [Vercel](https://vercel.com) with zero extra configuration.
