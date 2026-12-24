@@ -27,7 +27,7 @@ const projects: Project[] = [
     description:
       'A modern blog built with Laravel and Filament PHP, featuring a comprehensive admin dashboard for content management and a clean frontend for readers.',
     tags: ['Filament', 'Laravel', 'MySql', 'Deployment'],
-    link: 'https://airworthinessforum.com/',
+    link: 'https://github.com/dinsuprano/blog-kapal',
   },
   {
     id: 3,

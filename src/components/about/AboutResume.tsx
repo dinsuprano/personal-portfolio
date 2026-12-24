@@ -4,7 +4,7 @@ const experience = [
   {
     id: 1,
     hash: 'a9f4c21',
-    period: '2025 - Present',
+    period: '2025 - 2026',
     role: 'Freelance Software Developer (Contract for Service)',
     company: 'TNB Labs Sdn Bhd',
     description:
